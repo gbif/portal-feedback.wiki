@@ -12,7 +12,7 @@ Based on [example page for OBIS Network](https://demo.gbif-dev.org/network/2b7c7
   * Last published date (on dataset in dataset list)
   * Publishing organisation (on dataset in dataset list)
 * Access point OTHER on Dryad page not helpful - should only be shown if access point type can be determined. Currently not shown on [current Dryad Network page](http://www.gbif.org/network/16ab5405-6c94-4189-ac71-16ca3b753df7) anyways. 
-* Network not appearing in omni search results, e.g. https://demo.gbif-dev.org/search?q=dryad 
+* Network not appearing in omni search results, e.g. https://demo.gbif-dev.org/search?q=dryad Please refer to the [Network API](http://www.gbif.org/developer/registry#networks).
 
 ### Suggestions
 * (Continue) to ensure dataset list is sorted, starting with most recently updated dataset
@@ -32,6 +32,7 @@ Based on [example page for Participant Node Managers Committee Node](https://dem
   * Address
   * Number of records published from dataset list item:
 * Strange contact "BioCase" visible https://demo.gbif-dev.org/node/d8bbf693-a180-4995-94fe-6130795dcf2f#contacts but not shown in current portal http://www.gbif.org/node/d8bbf693-a180-4995-94fe-6130795dcf2f 
+* Node not appearing in omni search results, e.g.https://demo.gbif-dev.org/search?q=BioCASE Please refer to the [Node API](http://www.gbif.org/developer/registry#nodes).
 
 ### Suggestions
 * For Nodes/Countries, I'd like to suggest that the Admin team be primary point of contact to answer missing contact inquiries instead of GBIF Helpdesk. The Admin team administer the GBIF Directory. The GBIF Helpdesk administers the GBIF Registry, which synchronises with the GBIF Directory. 
