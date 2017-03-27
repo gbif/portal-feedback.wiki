@@ -38,3 +38,4 @@ Based on [example page for Participant Node Managers Committee Node](https://dem
 * (Continue) to ensure dataset list is sorted, starting with most recently updated dataset
 * State number of latest published datasets above dataset list to make clear how many items are in list 
 * State number of endorsed publishers above endorsed publishers list to make clear how many items are in list 
+* For each endorsed publisher, show how many occurrence records they publish (available as occurrence search facet)
