@@ -63,4 +63,4 @@ Based on [example page for Spain](https://demo.gbif-dev.org/country/es/participa
 ### Suggestions
 * Make country report much more prominent
 * About vs Published views of map on https://demo.gbif-dev.org/country/es have exact same URL and can lead to confusion during navigation. Would it be possible to make the browser remember what view (About vs Published) the user was last on?  
-
+* Make it obvious when there is no "Published" trends, e.g. for Saudi Arabia https://demo.gbif-dev.org/country/SA/trends 
