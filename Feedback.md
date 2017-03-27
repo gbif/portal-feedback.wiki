@@ -18,4 +18,23 @@ Based on [example page for OBIS Network](https://demo.gbif-dev.org/network/2b7c7
 * (Continue) to ensure dataset list is sorted, starting with most recently updated dataset
 * State number of published datasets (213) above dataset list to make clear how many items are in list
 
+## Node page
 
+Based on [example page for Participant Node Managers Committee Node](https://demo.gbif-dev.org/node/7f48e0c8-5c96-49ec-b972-30748e339115) and [example page for BioCASE Node](https://demo.gbif-dev.org/node/d8bbf693-a180-4995-94fe-6130795dcf2f).
+
+### Bugs
+
+* Don't show 0 published datasets, to prevent shaming publishing organisation
+* Member status name different (compare "Other Associate Participant" to "Associate"). Changing the name may have political consequences therefore please consult with the Admin team. 
+* Node manager title different (compare "Node Manager" to "Participant node manager"). Changing the name may have political consequences therefore please consult with the Admin team. 
+* The description underneath the title is missing, e.g. "A GBIF Associate Participant Organization from Europe".
+* Compared to current Node page, the following information is missing:
+  * Address
+  * Number of records published from dataset list item:
+* Strange contact "BioCase" visible https://demo.gbif-dev.org/node/d8bbf693-a180-4995-94fe-6130795dcf2f#contacts but not shown in current portal http://www.gbif.org/node/d8bbf693-a180-4995-94fe-6130795dcf2f 
+
+### Suggestions
+* For Nodes/Countries, I'd like to suggest that the Admin team be primary point of contact to answer missing contact inquiries instead of GBIF Helpdesk. The Admin team administer the GBIF Directory. The GBIF Helpdesk administers the GBIF Registry, which synchronises with the GBIF Directory. 
+* (Continue) to ensure dataset list is sorted, starting with most recently updated dataset
+* State number of latest published datasets above dataset list to make clear how many items are in list 
+* State number of endorsed publishers above endorsed publishers list to make clear how many items are in list 
