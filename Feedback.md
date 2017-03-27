@@ -75,6 +75,7 @@ Based on [example page 1](http://www.gbif.org/publisher/4b4b2111-ee51-45f5-bf5e-
   * Address (although I spotted it in the contacts section). The result is a strange list of contacts at the top of https://demo.gbif-dev.org/publisher/4b4b2111-ee51-45f5-bf5e-f535f4a1c9dc
 * Zoom level on current publisher page http://www.gbif.org/publisher/4b4b2111-ee51-45f5-bf5e-f535f4a1c9dc is better than new publisher page https://demo.gbif-dev.org/publisher/4b4b2111-ee51-45f5-bf5e-f535f4a1c9dc 
 * Description of georeferenced data missing, e.g. "The map shows georeferenced data for all datasets published. 80% of all data is georeferenced." - shown on current publisher map: http://www.gbif.org/publisher/4b4b2111-ee51-45f5-bf5e-f535f4a1c9dc
+* Missing pageable list of published datasets as shown on Network page, Node page, etc.
 
 ### Suggestions 
 * Don't show 0 installations hosted https://demo.gbif-dev.org/publisher/4b4b2111-ee51-45f5-bf5e-f535f4a1c9dc Publishers are being recommended to reuse existing hosting centres where possible. 
