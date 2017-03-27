@@ -30,7 +30,7 @@ Based on [example page for Participant Node Managers Committee Node](https://dem
 * The description underneath the title is missing, e.g. "A GBIF Associate Participant Organization from Europe".
 * Compared to current Node page, the following information is missing:
   * Address
-  * Number of records published from dataset list item:
+  * Number of records published from dataset list item
 * Strange contact "BioCase" visible https://demo.gbif-dev.org/node/d8bbf693-a180-4995-94fe-6130795dcf2f#contacts but not shown in current portal http://www.gbif.org/node/d8bbf693-a180-4995-94fe-6130795dcf2f 
 * Node not appearing in omni search results, e.g.https://demo.gbif-dev.org/search?q=BioCASE Please refer to the [Node API](http://www.gbif.org/developer/registry#nodes).
 
@@ -40,3 +40,27 @@ Based on [example page for Participant Node Managers Committee Node](https://dem
 * State number of latest published datasets above dataset list to make clear how many items are in list 
 * State number of endorsed publishers above endorsed publishers list to make clear how many items are in list 
 * For each endorsed publisher, show how many occurrence records they publish (available as occurrence search facet)
+
+## Country Participant 
+
+Based on [example page for Spain](https://demo.gbif-dev.org/country/es/participant) and [example page for Saudi Arabia](https://demo.gbif-dev.org/country/SA).
+
+### Bugs
+* Quick links in sidebar http://www.gbif.org/country/ES/participation missing from https://demo.gbif-dev.org/country/es/participant 
+* Link to/list of news events tagged with Spain http://www.gbif.org/country/ES/news missing from https://demo.gbif-dev.org/country/es
+* Link to/list of publications tagged with at least one author from Spain http://www.gbif.org/country/ES/publications missing from missing from https://demo.gbif-dev.org/country/es
+* Compared to current Country page, the following information is missing:
+  * Address
+  * Node Established
+* Number of datasets published by Spain on https://demo.gbif-dev.org/country/es The current page http://www.gbif.org/country/ES/publishing breaks the dataset counts down by type with number of records http://www.gbif.org/country/ES/publishing (not that you should do this, just saying).
+* Number of occurrence records published by Spain on https://demo.gbif-dev.org/country/es 
+* "Countries of origin" section http://www.gbif.org/country/ES/publishing missing from https://demo.gbif-dev.org/country/es
+* "Data published by Spain" section http://www.gbif.org/country/ES/publishing missing from https://demo.gbif-dev.org/country/es (although maybe this section can disappear now that 'metrics' are being deprecated?)
+* "Countries, territories or islands publishing data about Spain" section http://www.gbif.org/country/ES/about missing from https://demo.gbif-dev.org/country/es 
+* Description under title http://www.gbif.org/country/ES/summary missing from new page, e.g. "A GBIF Voting participant from Europe / Names of countries, territories and islands are based on the ISO 3166-1 standard." 
+* "Occurrence located in Spain" section http://www.gbif.org/country/ES/about missing from https://demo.gbif-dev.org/country/es (although maybe this section can disappear now that 'metrics' are being deprecated?)
+
+### Suggestions
+* Make country report much more prominent
+* About vs Published views of map on https://demo.gbif-dev.org/country/es have exact same URL and can lead to confusion during navigation. Would it be possible to make the browser remember what view (About vs Published) the user was last on?  
+
