@@ -65,3 +65,15 @@ Based on [example page for Spain](https://demo.gbif-dev.org/country/es/participa
 * About vs Published views of map on https://demo.gbif-dev.org/country/es have exact same URL and can lead to confusion during navigation. Would it be possible to make the browser remember what view (About vs Published) the user was last on?  
 * Make it obvious when there is no "Published" trends, e.g. for Saudi Arabia https://demo.gbif-dev.org/country/SA/trends 
 * Wording change? "Change over time in data about species from Spain available from GBIF.org." to "Change over time in data about species located in Spain available from GBIF.org."
+
+## Publisher page
+
+Based on [example page 1](http://www.gbif.org/publisher/4b4b2111-ee51-45f5-bf5e-f535f4a1c9dc) and [example page 2](https://demo.gbif-dev.org/publisher/2cd829bb-b713-433d-99cf-64bef11e5b3e).
+
+### Bugs
+* Compared to current Publisher page, the following information is missing:
+  * Address (although I spotted it in the contacts section). The result is a strange list of contacts at the top of https://demo.gbif-dev.org/publisher/4b4b2111-ee51-45f5-bf5e-f535f4a1c9dc
+* Zoom level on current publisher page http://www.gbif.org/publisher/4b4b2111-ee51-45f5-bf5e-f535f4a1c9dc is better than new publisher page https://demo.gbif-dev.org/publisher/4b4b2111-ee51-45f5-bf5e-f535f4a1c9dc 
+
+### 
+* Don't show 0 installations hosted https://demo.gbif-dev.org/publisher/4b4b2111-ee51-45f5-bf5e-f535f4a1c9dc Publishers are being recommended to reuse existing hosting centres where possible. 
